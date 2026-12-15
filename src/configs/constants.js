@@ -63,24 +63,17 @@ export const PROJECTS = [
   },
 ];
 
-export const SKILLS = [
-  "React.js",
-  "JavaScript",
-  "TypeScript",
-  "HTML",
-  "CSS",
-  "jQuery",
-  "Python",
-  "Tailwind CSS",
-  "React Router",
-  "REST APIs",
-  "Swagger / OpenAPI",
-  "Git",
-  "Vite",
-  "IIS",
-  "Material UI",
-  "Bootstrap",
-  "Sass",
-  "WebSocket",
-  "Figma",
+export const SKILL_GROUPS = [
+  {
+    title: "Frontend",
+    skills: ["React.js", "Next.js", "JavaScript", "TypeScript", "HTML", "CSS", "Tailwind CSS", "React Router", "jQuery", "Sass", "Material UI", "Bootstrap"],
+  },
+  {
+    title: "Backend & APIs",
+    skills: ["Node.js", "Python", "REST APIs", "Swagger / OpenAPI", "WebSocket"],
+  },
+  {
+    title: "Tools",
+    skills: ["Git", "Vite", "IIS", "Figma"],
+  },
 ];

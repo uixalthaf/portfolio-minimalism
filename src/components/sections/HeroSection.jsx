@@ -1,6 +1,7 @@
 import React from "react";
 import { PROFILE } from "../../configs/constants";
 import { calculateExp } from "../../utils/calculateExp";
+import { assetUrl } from "../../configs/assets";
 
 export default function HeroSection() {
   const currentExperience = calculateExp();
@@ -9,7 +10,8 @@ export default function HeroSection() {
     <section className="hero reveal reveal-1">
       <div className="identity reveal reveal-2">
         <div>
-          <h4 className="!mb-2">{PROFILE.name}</h4>
+          <img className="hero-avatar" src={assetUrl("cozy-workspace.png")} alt="Illustration of a cozy coding workspace" />
+          <h1 className="hero-name">{PROFILE.name}</h1>
           <span className="identity-role">{PROFILE.role}</span>
         </div>
 
