@@ -56,13 +56,16 @@
 
 .personal-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
 }
 
 .personal-interest {
   min-width: 0;
   overflow: hidden;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
   padding: 8px;
   border: 1px solid var(--line);
   border-radius: 9px;
@@ -79,7 +82,8 @@
 .interest-image {
   display: block;
   width: 100%;
-  height: 112px;
+  height: 100%;
+  aspect-ratio: 1;
   border-radius: 5px;
   object-fit: contain;
 }
@@ -119,7 +123,7 @@
 .off-clock-section .media-list {
   display: flex;
   align-items: center;
-  min-height: 234px;
+  min-height: 196px;
   margin: 0 -8px;
   padding: 12px 8px 18px;
   overflow-x: auto;
@@ -131,15 +135,13 @@
 .off-clock-section .media-row {
   position: relative;
   z-index: 0;
-  flex: 0 0 150px;
-  width: 150px;
-  min-width: 150px;
-  height: 210px;
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin-right: -30px;
-  padding: 7px;
+  flex: 0 0 108px;
+  width: 108px;
+  min-width: 108px;
+  height: 164px;
+  display: block;
+  margin-right: -20px;
+  padding: 5px;
   overflow: hidden;
   border: 1px solid var(--card-outline);
   border-radius: 12px;
@@ -159,10 +161,7 @@
 .off-clock-section .media-row:hover,
 .off-clock-section .media-row:focus-visible {
   z-index: 2;
-  flex-basis: 198px;
-  width: 198px;
-  margin-right: 0;
-  transform: translateY(-5px) rotate(0);
+  transform: translateY(-4px) scale(1.045) rotate(0);
   background: var(--surface-raised);
   box-shadow: 0 13px 25px color-mix(in srgb, var(--ink) 16%, transparent);
 }
@@ -173,26 +172,16 @@
 }
 
 .media-thumb {
-  flex: 0 0 auto;
   display: block;
-  width: 136px;
-  min-width: 136px;
-  height: 194px;
+  width: 100%;
+  height: 100%;
   border-radius: 7px;
   background: var(--line);
   object-fit: cover;
   object-position: center;
-  transition: width .3s ease, min-width .3s ease, height .3s ease;
 }
 
-.off-clock-section .media-row:hover .media-thumb,
-.off-clock-section .media-row:focus-visible .media-thumb {
-  width: 70px;
-  min-width: 70px;
-  height: 112px;
-}
-
-.media-meta { min-width: 0; color: var(--ink); }
+.media-meta { display: none !important; }
 
 .media-kind {
   display: block;
@@ -226,15 +215,8 @@
 }
 
 @media (max-width: 650px) {
-  .personal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .interest-image { height: 120px; }
   .personal-intro h1 { font-size: 30px; }
-  .off-clock-section .media-row { flex-basis: 130px; width: 130px; min-width: 130px; height: 190px; margin-right: -25px; }
-  .media-thumb { width: 116px; min-width: 116px; height: 174px; }
-  .off-clock-section .media-row:hover,
-  .off-clock-section .media-row:focus-visible { flex-basis: 180px; width: 180px; }
-  .off-clock-section .media-row:hover .media-thumb,
-  .off-clock-section .media-row:focus-visible .media-thumb { width: 62px; min-width: 62px; height: 100px; }
+  .off-clock-section .media-row { flex-basis: 96px; width: 96px; min-width: 96px; height: 148px; margin-right: -17px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
