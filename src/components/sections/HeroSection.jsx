@@ -11,7 +11,9 @@ export default function HeroSection() {
       <div className="identity reveal reveal-2">
         <div>
           <img className="hero-avatar" src={assetUrl("cozy-workspace.png")} alt="Illustration of a cozy coding workspace" />
-          <h1 className="hero-name">{PROFILE.name}</h1>
+          <h6 className="hero-name text-sm" style={{
+            fontSize: '18px',
+          }}>{PROFILE.name}</h6>
           <span className="identity-role">{PROFILE.role}</span>
         </div>
 

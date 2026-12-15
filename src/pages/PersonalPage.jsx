@@ -24,7 +24,7 @@ export default function PersonalPage({ theme, onToggleTheme }) {
       </header>
       <main>
         <section className="personal-intro reveal reveal-1">
-          <div className="label">A LITTLE ABOUT ME</div>
+          {/* <div className="label">A LITTLE ABOUT ME</div> */}
           <h1>This is me outside of the <span>browser</span></h1>
           <p>Music, painting, a few favorite films, and time at the gym.</p>
         </section>
@@ -41,7 +41,7 @@ export default function PersonalPage({ theme, onToggleTheme }) {
 
         <section className="personal-page-section section-reveal off-clock-section">
           <div className="off-clock-intro">
-            <div className="personal-kicker">OFF THE CLOCK</div>
+            {/* <div className="personal-kicker">OFF THE CLOCK</div> */}
             <h2>Things I keep coming back to</h2>
             <p>Books, films, and stories I enjoy getting lost in.</p>
           </div>
