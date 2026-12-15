@@ -55,9 +55,11 @@ textarea,
 
 .brand {
   color: var(--ink);
-  font: 500 14px "DM Mono", monospace;
+  font: 500 14px "Inter", Arial, sans-serif;
   text-decoration: none;
 }
+
+footer { font: 11px "Inter", Arial, sans-serif; }
 
 .theme-toggle {
   display: inline-flex;

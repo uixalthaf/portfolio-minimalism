@@ -19,22 +19,16 @@ export const EXPERIENCE = [
     company: PROFILE.company,
     role: "Frontend Engineer",
     date: "Aug 2023 — Present",
-    description:
-      "Building and maintaining frontend experiences with React, JavaScript and TypeScript, translating product requirements into responsive interfaces and reusable UI components.",
   },
   {
     company: PROFILE.company,
     role: "UI/UX Developer Intern",
     date: "Feb 2023 — Aug 2023",
-    description:
-      "Worked on user interface development and responsive layouts, turning design requirements into clean, usable web experiences.",
   },
   {
     company: "Chegg",
     role: "Chegg Expert",
     date: "Apr 2022 — Jan 2023",
-    description:
-      "Supported students by creating clear, structured explanations and solutions to subject-related questions.",
   },
 ];
 

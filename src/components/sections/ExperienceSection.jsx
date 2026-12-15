@@ -6,7 +6,7 @@ export default function ExperienceSection() {
   return (
     <section id="experience" className="block section-reveal">
       <div className="label">EXPERIENCE</div>
-      {EXPERIENCE.map(({ company, role, date, description }, index) => (
+      {EXPERIENCE.map(({ company, role, date }, index) => (
         <Row index={index} key={`${company}-${role}`} className="experience-row">
           <div className="experience-content">
             <div className="experience-heading">
@@ -16,7 +16,6 @@ export default function ExperienceSection() {
               </div>
               <div className="date">{date}</div>
             </div>
-            <p className="experience-description">{description}</p>
           </div>
         </Row>
       ))}
